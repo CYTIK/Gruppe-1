@@ -23,3 +23,13 @@ Dieses Repository enthält die Website eurer Gruppe.
 | `kontakt.html` | Kontaktseite |
 | `css/style.css` | Gemeinsames Aussehen |
 | `bilder/` | Bilder |
+
+
+
+
+
+
+
+
+
+
