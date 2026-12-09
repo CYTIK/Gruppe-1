@@ -7,8 +7,13 @@ body {
 }
 header {
   background: #2f5bea;
+  background-image: url("bilder/istockphoto-182168156-612x612.jpg");
+  background-size: cover;
+  background-position: center;
+  background-repeat: no-repeat;
   color: white;
   padding: 16px;
+  
 }
 nav a {
   color: white;
@@ -24,3 +29,14 @@ footer {
   color: #666;
   padding: 16px;
 }
+
+h6 {
+
+font-size: 1px;
+}
+
+ centered-text{
+
+top: 32px;  
+}
+
