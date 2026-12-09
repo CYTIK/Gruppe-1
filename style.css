@@ -27,16 +27,30 @@ main {
 footer {
   text-align: center;
   color: #666;
-  padding: 16px;
+  padding: 16px;-
 }
 
 h6 {
 
-font-size: 1px;
+font-size: 1.5px;
 }
 
- centered-text{
-
-top: 32px;  
+centered-text{
+vertical-align: top;
+text-align: left;
 }
+.row-top {
+    vertical-align: top;
+    text-align: left; /* optional: th centers text by default */
+  }
+
+  .raised-text {
+    /* Optional fine-tuning to nudge up or down */
+    margin-top: 0;
+    transform: translateY(-4px);
+  }
+
+  .images{
+    border-radius: 5%;
+  }
 
