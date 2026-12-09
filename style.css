@@ -4,6 +4,7 @@ body {
   margin: 0;
   line-height: 1.5;
   color: #222;
+  size: 2em;
 }
 header {
   background-color: #2f5bea;
@@ -42,16 +43,21 @@ centered-text {
 
 .row-top {
   vertical-align: top;
-  text-align: left; /* optional: th centers text by default */
+  text-align: left;
 }
 
 .raised-text {
   /* Optional fine-tuning to nudge up or down */
   margin-top: 0;
   transform: translateY(-0.25em); /* -4px / 16 */
+  size: 30em;
 }
 
   .images{
     border-radius: 5%;
+  }
+
+  li {
+    font-size: medium;
   }
 
