@@ -12,8 +12,7 @@ header {
   background-position: center center;
   background-repeat: no-repeat;
   color: white;
-  padding: 80px 20px;
-  min-height: 450px;
+  padding: 5em;
 }
 nav a {
   color: white;
